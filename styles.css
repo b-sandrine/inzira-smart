@@ -1,0 +1,294 @@
+@import url('https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 1.6;
+    color: var(--text-dark);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+:root {
+    --primary-color: #ffffff;
+    --secondary-color: #6c757d;
+    --accent-color: #007bff;
+    --background-dark: #2c3e50;
+    --background-light: #34495e;
+    --text-light: #ffffff;
+    --text-dark: #2c3e50;
+    --success-color: #28a745;
+    --warning-color: #17a2b8;
+    --error-color: #dc3545;
+    --light-grey: #f8f9fa;
+    --medium-grey: #6c757d;
+    --dark-grey: #495057;
+}
+
+h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+h2 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: var(--accent-color);
+}
+
+p {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 20px;
+    background: var(--light-grey);
+    border-radius: 15px;
+    color: var(--text-dark);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+section {
+    background: var(--light-grey);
+    margin-bottom: 25px;
+    padding: 25px;
+    border-radius: 15px;
+    color: var(--text-dark);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    border: 1px solid var(--medium-grey);
+}
+
+button {
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.2rem;
+    font-weight: 600;
+    padding: 15px 25px;
+    margin: 10px 5px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    min-height: 60px;
+    min-width: 200px;
+    display: inline-block;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+button:focus {
+    outline: 3px solid var(--accent-color);
+    outline-offset: 2px;
+    transform: scale(1.05);
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.4);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+.primary-btn {
+    background: linear-gradient(45deg, var(--accent-color), #0056b3);
+    color: var(--text-light);
+}
+
+.primary-btn:hover {
+    background: linear-gradient(45deg, #0056b3, var(--accent-color));
+}
+
+.secondary-btn {
+    background: linear-gradient(45deg, var(--medium-grey), var(--dark-grey));
+    color: var(--text-light);
+}
+
+.secondary-btn:hover {
+    background: linear-gradient(45deg, var(--dark-grey), var(--medium-grey));
+}
+
+.emergency-btn {
+    background: linear-gradient(45deg, var(--error-color), #c82333);
+    color: var(--text-light);
+    font-size: 1.4rem;
+    padding: 20px 30px;
+    min-width: 250px;
+    animation: pulse 2s infinite;
+}
+
+.emergency-btn:hover {
+    background: linear-gradient(45deg, #c82333, var(--error-color));
+    animation: none;
+}
+
+button:disabled {
+    background: var(--medium-grey);
+    color: var(--light-grey);
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+label {
+    display: block;
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 15px 0 5px 0;
+    color: var(--accent-color);
+}
+
+input[type="range"] {
+    width: 100%;
+    max-width: 300px;
+    height: 8px;
+    border-radius: 5px;
+    background: #ddd;
+    outline: none;
+    margin: 10px 0;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+    appearance: none;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background: var(--accent-color);
+    cursor: pointer;
+}
+
+input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+#status, #voiceStatus, #navigationStatus, #busStatus, #emergencyStatus {
+    padding: 15px;
+    border-radius: 8px;
+    margin: 15px 0;
+    font-weight: 600;
+    text-align: center;
+}
+
+#status {
+    color: var(--success-color);
+}
+
+#voiceStatus {
+    background: rgba(0, 123, 255, 0.1);
+    border: 2px solid var(--accent-color);
+    color: var(--accent-color);
+}
+
+#navigationStatus {
+    background: rgba(23, 162, 184, 0.1);
+    border: 2px solid var(--warning-color);
+    color: var(--warning-color);
+}
+
+#busStatus {
+    background: rgba(108, 117, 125, 0.1);
+    border: 2px solid var(--medium-grey);
+    color: var(--medium-grey);
+}
+
+#emergencyStatus {
+    background: rgba(220, 53, 69, 0.1);
+    border: 2px solid var(--error-color);
+    color: var(--error-color);
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    background: var(--light-grey);
+    border-radius: 15px;
+    color: var(--text-dark);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    
+    h1 {
+        font-size: 2rem;
+    }
+    
+    h2 {
+        font-size: 1.5rem;
+    }
+    
+    button {
+        width: 100%;
+        margin: 5px 0;
+    }
+    
+    section {
+        padding: 20px;
+    }
+}
+
+@media (prefers-contrast: high) {
+    body {
+        background: #000000;
+        color: #ffffff;
+    }
+    
+    section {
+        background: #ffffff;
+        color: #000000;
+        border: 3px solid #000000;
+    }
+    
+    button {
+        border: 3px solid #000000;
+    }
+    
+    header, footer {
+        background: #ffffff;
+        color: #000000;
+        border: 3px solid #000000;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    button, .emergency-btn {
+        animation: none;
+        transition: none;
+    }
+    
+    button:hover {
+        transform: none;
+    }
+}

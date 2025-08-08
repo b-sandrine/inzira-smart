@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inzira SMART - Accessible Navigation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header role="banner">
+        <h1>Inzira SMART Navigation</h1>
+        <p id="status" aria-live="polite">Ready to assist you</p>
+    </header>
+
+    <main role="main">
+        <section id="voice-controls" aria-labelledby="voice-title">
+            <h2 id="voice-title">Voice Commands</h2>
+            <button id="startVoice" class="primary-btn" aria-label="Start voice recognition">
+                🎤 Start Voice Commands
+            </button>
+            <button id="stopVoice" class="secondary-btn" aria-label="Stop voice recognition" disabled>
+                ⏹️ Stop Voice Commands
+            </button>
+            <p id="voiceStatus" aria-live="polite">Voice commands are ready</p>
+        </section>
+
+        <section id="navigation" aria-labelledby="nav-title">
+            <h2 id="nav-title">Navigation</h2>
+            <button id="startNavigation" class="primary-btn" aria-label="Start voice-guided navigation">
+                🚶 Start Walking Navigation
+            </button>
+            <button id="stopNavigation" class="secondary-btn" aria-label="Stop navigation" disabled>
+                🛑 Stop Navigation
+            </button>
+            <div id="navigationStatus" aria-live="polite"></div>
+        </section>
+
+        <section id="bus-info" aria-labelledby="bus-title">
+            <h2 id="bus-title">Bus Information</h2>
+            <button id="getBusInfo" class="primary-btn" aria-label="Get bus information">
+                🚌 Get Bus Info
+            </button>
+            <div id="busStatus" aria-live="polite"></div>
+        </section>
+
+        <section id="emergency" aria-labelledby="emergency-title">
+            <h2 id="emergency-title">Emergency</h2>
+            <button id="sosButton" class="emergency-btn" aria-label="Emergency SOS - Press for immediate help">
+                🆘 SOS Emergency
+            </button>
+            <p id="emergencyStatus" aria-live="assertive"></p>
+        </section>
+
+        <section id="settings" aria-labelledby="settings-title">
+            <h2 id="settings-title">Settings</h2>
+            <label for="speechRate">Speech Rate:</label>
+            <input type="range" id="speechRate" min="0.5" max="2" step="0.1" value="1" aria-describedby="speechRateValue">
+            <span id="speechRateValue">1.0</span>
+            
+            <label for="vibrationToggle">Enable Vibration:</label>
+            <input type="checkbox" id="vibrationToggle" checked aria-describedby="vibrationDesc">
+            <span id="vibrationDesc">Vibrate on important events</span>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <p>Inzira SMART - Making navigation accessible for everyone</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
